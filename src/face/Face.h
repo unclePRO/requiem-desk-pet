@@ -15,4 +15,5 @@ public:
     void eye(int x1, int y1, int h, int w);
     void blink();
     void update();
+    void drawOpen();
 };

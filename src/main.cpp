@@ -22,14 +22,9 @@ void setup() {
   display.setCursor(0, 0);
   // display.println("HI DOSTO");
   // display.display();
+  face.drawOpen();
 }
 
-void loop() {
-  display.clearDisplay();
-  int h = 20;
-  face.eye(-30, 10, h, 30);
-  face.eye(30, 10, h, 30);
-  display.display();
-  
+void loop() {  
   face.update();
 }

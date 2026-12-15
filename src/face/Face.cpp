@@ -22,6 +22,7 @@ void Face::blink() {
     display.display();
     delay(6);
   }
+  drawOpen();
 }
 
 void Face::update() {
@@ -29,4 +30,12 @@ void Face::update() {
     lastBlink = millis();   // remember when this happened
     this->blink();
   }
+}
+
+void Face::drawOpen() {
+  display.clearDisplay();
+  int h = 20;
+  eye(-30, 10, h, 30);
+  eye(30, 10, h, 30);
+  display.display();
 }
