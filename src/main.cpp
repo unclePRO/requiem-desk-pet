@@ -9,7 +9,7 @@
 const int buttonPin = 18;
 
 Adafruit_SSD1306 display(128, 64, &Wire, -1);
-Face face(display, 10000);
+Face face(display, 10000, 15000);
 
 void setup() {
   Serial.begin(115200);
@@ -22,7 +22,7 @@ void setup() {
   display.setCursor(0, 0);
   // display.println("HI DOSTO");
   // display.display();
-  face.drawOpen();
+  face.drawIdle();
 }
 
 void loop() {  
