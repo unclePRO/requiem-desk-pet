@@ -7,7 +7,7 @@ Face::Face(Adafruit_SSD1306& d, unsigned long bi)
 
 
 void Face::eye(int x1, int y1, int h, int w) {
-  display.fillRoundRect(cx(x1 - (w / 2)), cy(y1 + (h / 2)), w, h, 6, ON);
+  display.fillRoundRect(utils::cx(x1 - (w / 2)), utils::cy(y1 + (h / 2)), w, h, 6, ON);
 }
 
 void Face::blink() {
@@ -25,7 +25,7 @@ void Face::blink() {
 }
 
 void Face::update() {
-    if (millis() - lastBlink >= blinkInterval) {
+  if (millis() - lastBlink >= blinkInterval) {
     lastBlink = millis();   // remember when this happened
     this->blink();
   }
