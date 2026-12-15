@@ -3,7 +3,7 @@
 #include <Adafruit_SSD1306.h>
 #include <Wire.h>
 
-#include "utils.h"
+#include "utils/utils.h"
 #include "face/Face.h"
 #include "config.h"
 

@@ -1,5 +1,5 @@
 #include "Face.h"
-#include "utils.h"
+#include "utils/utils.h"
 #include "config.h"
 
 Face::Face(Adafruit_SSD1306& d, unsigned long bi)
@@ -7,7 +7,7 @@ Face::Face(Adafruit_SSD1306& d, unsigned long bi)
 
 
 void Face::eye(int x1, int y1, int h, int w) {
-  display.fillRoundRect(x(x1 - (w / 2)), y(y1 + (h / 2)), w, h, 6, ON);
+  display.fillRoundRect(cx(x1 - (w / 2)), cy(y1 + (h / 2)), w, h, 6, ON);
 }
 
 void Face::blink() {
